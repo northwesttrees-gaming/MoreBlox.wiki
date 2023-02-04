@@ -2,8 +2,8 @@
 
 ## Pages
 
-### [Community Hub]()
-- [Crafting Recipes]()
+### [Community Hub](https://github.com/northwesttrees-gaming/MoreBlox/wiki/Community-Hub)
+- [Crafting Recipes](https://github.com/northwesttrees-gaming/MoreBlox/wiki/Crafting-Recipes)
 
-### [Development Hub]()
-- [Stockpile Tags]()
+### [Development Hub](https://github.com/northwesttrees-gaming/MoreBlox/wiki/Development-Hub)
+- [Stockpile Tags](https://github.com/northwesttrees-gaming/MoreBlox/wiki/Stockpile-Tags)
