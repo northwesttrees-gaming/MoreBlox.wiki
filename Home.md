@@ -1,4 +1,9 @@
-Welcome to the MoreBlox wiki!
-| [Community Hub]() | [Development Hub]() |
-| --- | --- |
-| [Crafting Recipes]() | [Stockpile Tags]() |
+# Welcome to the MoreBlox wiki!
+
+## Pages
+
+### [Community Hub]()
+- [Crafting Recipes]()
+
+### [Development Hub]()
+- [Stockpile Tags]()
