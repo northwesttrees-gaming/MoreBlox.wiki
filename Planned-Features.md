@@ -18,7 +18,9 @@
 # 2.1 - The Rock Update
 - New stockpiles for:
   - stone 
-  - cobblestone 
+  - cobblestone
+  - mossy cobblestone
+  - stonebricks
   - deepslate
   - sandstond and red sandstone
   - andesite
