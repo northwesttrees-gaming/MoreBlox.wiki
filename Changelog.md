@@ -1,13 +1,18 @@
-# Changelogs
+# Overview
 A list of changes can be found here during the development of things I add to the modification.
+
 | Release Section |
 | --- |
 | [2.0.0](https://github.com/northwesttrees-gaming/MoreBlox/wiki/Changelog#200---the-lumber-update) |
 
+# Releases
 ## 2.0.0 - The Lumber Update
-| [Top]() |
+| [Top](https://github.com/northwesttrees-gaming/MoreBlox/wiki/Changelog#changelogs) |
 | --- |
-| |
+
+### Overview
+This update adds many foundational features from the original concept of the mod but focuses on wood types and stockpiles.
+
 ### Advancements
 - Added the main advancement for MoreBlox.
 - Added an advancement for crafting a sickle.
