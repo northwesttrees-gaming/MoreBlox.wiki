@@ -7,7 +7,7 @@ A list of changes can be found here during the development of things I add to th
 
 # Releases
 ## 2.0.0 - The Lumber Update
-| [Top](https://github.com/northwesttrees-gaming/MoreBlox/wiki/Changelog#changelogs) |
+| [Top](https://github.com/northwesttrees-gaming/MoreBlox/wiki/Changelog#overview) |
 | --- |
 
 ### Overview
