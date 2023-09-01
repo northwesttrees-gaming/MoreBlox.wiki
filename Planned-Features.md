@@ -3,6 +3,7 @@
 - **Crafting Stations** - [*Full List*](https://github.com/northwesttrees-gaming/MoreBlox/issues/48)
 - **Crops** - [*Full List*](https://github.com/northwesttrees-gaming/MoreBlox/issues/44)
 - **Entities** - [*Full List*](https://github.com/northwesttrees-gaming/MoreBlox/issues/43)
+- **Food** - [*Full List*](https://github.com/northwesttrees-gaming/MoreBlox/issues/50)
 - **Minting & Trading** - [*Full List*](https://github.com/northwesttrees-gaming/MoreBlox/issues/49)
 - **Resources** - *Full List*
 - **Signs** - [*Full List*](https://github.com/northwesttrees-gaming/MoreBlox/issues/47)
