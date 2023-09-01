@@ -1,3 +1,10 @@
-# Rough Outline
+# Outline
+- **Carts** - *Full List*
+- **Crafting Stations** - *Full List*
+- **Crops** - *Full List*
 - **Entities** - [*Full List*](https://github.com/northwesttrees-gaming/MoreBlox/issues/43)
+- **Minting & Trading** - *Full List*
+- **Resources** - *Full List*
+- **Signs** - *Full List*
 - **Storage Blocks** - [*Full List*](https://github.com/northwesttrees-gaming/MoreBlox/issues/42)
+- **Weapons** - *Full List*
