@@ -7,4 +7,4 @@
 - **Resources** - *Full List*
 - **Signs** - *Full List*
 - **Storage Blocks** - [*Full List*](https://github.com/northwesttrees-gaming/MoreBlox/issues/42)
-- **Weapons** - *Full List*
+- **Weapons** - [*Full List*](https://github.com/northwesttrees-gaming/MoreBlox/issues/46)
