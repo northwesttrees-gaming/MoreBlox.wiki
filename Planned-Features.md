@@ -1,6 +1,6 @@
 # Outline
 - **Carts** - [*Full List*](https://github.com/northwesttrees-gaming/MoreBlox/issues/45)
-- **Crafting Stations** - *Full List*
+- **Crafting Stations** - [*Full List*](https://github.com/northwesttrees-gaming/MoreBlox/issues/48)
 - **Crops** - [*Full List*](https://github.com/northwesttrees-gaming/MoreBlox/issues/44)
 - **Entities** - [*Full List*](https://github.com/northwesttrees-gaming/MoreBlox/issues/43)
 - **Minting & Trading** - *Full List*
