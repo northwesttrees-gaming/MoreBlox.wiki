@@ -1,1 +1,2 @@
 # Welcome to the MoreBlox wiki!
+MoreBlox is a Minecraft modification made with MCreator. The modification focuses on medieval things such as foods, crops, animals and mechanics. MoreBlox has recently moved over to version 2 which focuses on an outline rather than just storage. We have made the mod easy to use but if you looking for general information about the mod you can find it here!
