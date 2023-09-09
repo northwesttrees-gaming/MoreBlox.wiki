@@ -44,7 +44,7 @@ Each type has two versions (open and closed).
 | Sweet Berries | 2.0.0 | 2.0.0 | | Foxes | | | Fox |
 | Wheat | 2.0.0 | 2.0.0 | | | | | Cow, Goat, Llama, Mooshroom, Sheep |
 
-# MoreBlox Tags
+## MoreBlox Tags
 | Name | Block | Item | Entity | Notes |
 | --- | --- | --- | --- | --- |
 | barrels | X | X | | Block tag is used for right-click mechanics. Used to assign NBT variables when the block is placed. |
@@ -55,12 +55,12 @@ Each type has two versions (open and closed).
 | barrels/breeding/wheat | | | X | Used for breeding animals that use wheat for breeding |
 | barrels/allowed_items | | X | | Supported items for the barrel inventory |
 
-# Config Files
+## Config Files
 | Name | Path | Use |
 | --- | --- | --- |
 | barrels.json | game_dir/config/moreblox/ | Config file that can be edited to add custom barrels |
 
-# NBT Variables
+## NBT Variables
 ### Block
 | Name | Type | Use |
 | --- | --- | --- |
