@@ -3,4 +3,4 @@
 | --- | --- | --- | --- |
 | 🚛 Carts | 🔨 Crafting | 🌱 Crops | 🍺 Drinks |
 | 🐻 Entities | 🍎 Foods | 💰 Trading | 🧵 Resources |
-| 📦 Storage | ⚔ Weapons | | |
+| 📦 [Storage](https://github.com/northwesttrees-gaming/MoreBlox/wiki/Storage) | ⚔ Weapons | | |
