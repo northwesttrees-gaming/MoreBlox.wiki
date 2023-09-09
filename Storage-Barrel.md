@@ -1,6 +1,22 @@
 # Description
 The storage barrel is made for (loose/bulk goods). Things such as raw crops like potatoes or carrots, ores such as raw iron, or dust and small goods such as sugar, glowstone dust or other small contents that might be suited for barrel storage.
 
+### Unsupported Items
+Any items that are not supported for the type of block or are not the same resource as the lowest slot id will be dropped on the ground next to the block.
+
+### Appearance
+The block has two states open and closed. The top texture changes depending on the block being open or closed. When the block is open a custom texture of the resource using the same colour palette is displayed on the top of the barrel. When it's closed custom text is overlayed on the top of the barrel with the name of the resource.
+
+### Mechanics
+Some blocks have unique properties and mechanics that can be used. When barrels are open some mechanics run.
+
+- Barrels that store breeding items can be used to breed entities in a 16x16x16 area of the barrel. 
+- If mob griefing is enabled and the breeding mechanics are disabled then some barrels will attract entities. 
+- Gunpowder can be ignited using flint and steel or fire chargers when in the open state,  
+  this will then explode with a power depending on the amount of gunpowder in the barrel.
+- Glint Textures are applied to models that are enchanted. This is mainly a texture feature.
+- Some blocks such as glow berries, glowstone or glow ink sac items give off a bit of light when open.
+
 ## Block States
 Each type has two versions (open and closed).
 - **Resource** - *(The item that can be stored)*
@@ -49,11 +65,18 @@ Each type has two versions (open and closed).
 | --- | --- | --- | --- | --- |
 | barrels | X | X | | Block tag is used for right-click mechanics. Used to assign NBT variables when the block is placed. |
 | barrels/mechanics/igniter | | X | | Used in the right click procedure for explosion |
+| barrels/allowed_items | | X | | Supported items for the barrel inventory |
 | empty | | | X | An empty tag used for disabling entity mechanics |
 | barrels/attracted/berries | | | X | Used to attract foxes to the open berry blocks |
 | barrels/attracted/carrots | | | X | Used to attract rabbits to the open berry blocks |
+| barrels/breeding/potato | | | X | Used for breeding animals that use wheat for breeding |
+| barrels/breeding/carrot | | | X | Used for breeding animals that use wheat for breeding |
+| barrels/breeding/golden_carrot | | | X | Used for breeding animals that use wheat for breeding |
+| barrels/breeding/beetroot| | | X | Used for breeding animals that use wheat for breeding |
+| barrels/breeding/sweet_berry| | | X | Used for breeding animals that use wheat for breeding |
+| barrels/breeding/glow_berry| | | X | Used for breeding animals that use wheat for breeding |
 | barrels/breeding/wheat | | | X | Used for breeding animals that use wheat for breeding |
-| barrels/allowed_items | | X | | Supported items for the barrel inventory |
+| barrels/breeding/slime | | | X | Used for breeding animals that use wheat for breeding |
 
 ## NBT Variables
 ### Block
