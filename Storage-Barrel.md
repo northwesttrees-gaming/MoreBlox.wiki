@@ -55,6 +55,18 @@ Each type has two versions (open and closed).
 | barrels/breeding/wheat | | | X | Used for breeding animals that use wheat for breeding |
 | barrels/allowed_items | | X | | Supported items for the barrel inventory |
 
+## NBT Variables
+### Block
+| Name | Type | Use |
+| --- | --- | --- |
+| isOpen | Logic | Keeps track if the block is open or closed |
+| breedingEnabled | Logic | Will keep track if the block is set to breed mode |
+| type | String | Uses the "id" entry in the config file to set the block type |
+| name | String | Used in the GUI block name stores the localization path for the block |
+| attractTimer | Number | The timer that controls when entities should come to the block |
+| breedTimer | Number | The timer that controls the delay between breeding times |
+| explodePower | Number | The amount of power the block can explode with |
+
 ## Config Files
 | Name | Path | Use |
 | --- | --- | --- |
@@ -84,18 +96,6 @@ Below you can find the config file that makes blocks work properly.
   }
 }
 ```
-
-## NBT Variables
-### Block
-| Name | Type | Use |
-| --- | --- | --- |
-| isOpen | Logic | Keeps track if the block is open or closed |
-| breedingEnabled | Logic | Will keep track if the block is set to breed mode |
-| type | String | Uses the "id" entry in the config file to set the block type |
-| name | String | Used in the GUI block name stores the localization path for the block |
-| attractTimer | Number | The timer that controls when entities should come to the block |
-| breedTimer | Number | The timer that controls the delay between breeding times |
-| explodePower | Number | The amount of power the block can explode with |
 
 ## Adding Custom Barrels
 Read this page to see how to add support for your own mods using MCreator.
