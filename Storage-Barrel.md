@@ -60,6 +60,31 @@ Each type has two versions (open and closed).
 | --- | --- | --- |
 | barrels.json | game_dir/config/moreblox/ | Config file that can be edited to add custom barrels |
 
+### Example
+Below you can find the config file that makes blocks work properly.
+- "1" - This is an ID system using sub-objects, the script reads each ID the number of entries in the file.
+  This means that adding new entries with the next number for its ID will work and allow support for custom entries.
+  - "id" - This is the ID of the entry, make sure that it is not used in the file already or it could break mechanics.
+  It's good practice to use namespace_item_name.
+  - "open" - This is the block for the open model of the block. his should be the item namespace and registry of the block.
+  - "closed" - This is the block for the closed model of the block. his should be the item namespace and registry of the block.
+  - "resource" - This is the item for the resource that it should store. This should be the item namespace and registry of the item.
+  - "attract_mob_tag" - This is an entity tag that entities should be attracted to the block. You can use the moreblox:empty tag to disable this feature.
+  - "breed_mob_tag" - This is an entity tag that entities should be bread with the resource. You can use the moreblox:empty tag to disable this feature.
+
+```
+{
+  "1": {
+    "id": "minecraft_apple",
+    "open": "moreblox:apple_barrel",
+    "closed": "moreblox:closed_apple_barrel",
+    "resource": "minecraft:apple",
+    "attract_mob_tag": "moreblox:empty",
+    "breed_mob_tag": "moreblox:empty"
+  }
+}
+```
+
 ## NBT Variables
 ### Block
 | Name | Type | Use |
@@ -71,3 +96,7 @@ Each type has two versions (open and closed).
 | attractTimer | Number | The timer that controls when entities should come to the block |
 | breedTimer | Number | The timer that controls the delay between breeding times |
 | explodePower | Number | The amount of power the block can explode with |
+
+## Adding Custom Barrels
+Read this page to see how to add support for your own mods using MCreator.
+- Coming Soon
