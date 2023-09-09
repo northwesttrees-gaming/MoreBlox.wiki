@@ -3,6 +3,10 @@ The storage barrel is made for (loose/bulk goods). Things such as raw crops like
 
 ## Block States
 Each type has two versions (open and closed).
+- **Resource** - *(The item that can be stored)*
+- **Added** - *(When the resource block was added)*
+- **Updated** - *(When changes were made to the block)*
+- **Mechanic** - *(Advanced mechanics the block has support for)*
 
 | Resource | Added | Updated | Mechanic 1 | Mechanic 2 |
 | --- | --- | --- | --- | --- |
