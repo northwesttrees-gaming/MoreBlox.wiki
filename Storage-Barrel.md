@@ -58,7 +58,7 @@ Each type has two versions (open and closed).
 | Slime | 2.0.0 | 2.0.0 | | | | | Frog |
 | Sugar | 2.0.0 | 2.0.0 | | | | | |
 | Sweet Berries | 2.0.0 | 2.0.0 | | Foxes | | | Fox |
-| Wheat | 2.0.0 | 2.0.0 | | | | | Cow, Goat, Llama, Mooshroom, Sheep |
+| Wheat | 2.0.0 | 2.0.0 | | | | | Cow, Goat, Llama, Mooshroom, Sheep, Trader Llama |
 
 ## MoreBlox Tags
 | Name | Block | Item | Entity | Notes |
