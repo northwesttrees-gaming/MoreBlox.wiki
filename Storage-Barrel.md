@@ -44,7 +44,7 @@ Each type has two versions (open and closed).
 | Glow Ink Sac | 2.0.0 | 2.0.0 | Open | | | | |
 | Glowstone Dust | 2.0.0 | 2.0.0 | Open | | | | |
 | Golden Apple | 2.0.0 | 2.0.0 | | | | | |
-| Golden Carrot | 2.0.0 | 2.0.0 | | | | | Donkey, Horse, Rabbit |
+| Golden Carrot | 2.0.0 | 2.0.0 | | | | | Donkey, Horse, Pig, Rabbit |
 | Gunpowder | 2.0.0 | 2.0.0 | | | Open | | |
 | Honeycomb | 2.0.0 | 2.0.0 | | | | | |
 | Ink Sac | 2.0.0 | 2.0.0 | | | | | |
