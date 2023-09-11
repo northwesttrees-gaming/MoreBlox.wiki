@@ -8,6 +8,7 @@ This update adds all kinds of new barrels to the game with custom models and tex
 - Added filled barrels
 - Added support for open and closed states.
 - Added config support so other mods can add their own versions.
+- Added entity horse carts.
 - Added built-in recipe helper to the Storage Table.
 - Barrels now drop items that are not the same as the storage.
 - Barrels show the contents of their barrels
