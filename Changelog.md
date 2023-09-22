@@ -15,8 +15,8 @@ This update adds all kinds of new barrels to the game with custom models and tex
 - Barrels get textures from the base game.
 - Barrels have labels on the closed version.
 - Barrels can be opened or closed.
+- Barrels in breed mode will not be stolen from but instead will be used by entities for breeding.
 - Some barrels give off light sources
 - Some barrels can be ignited to blow up.
 - Some barrels when open can be stolen from by entities such as foxes or rabbits.
 - Some barrels can be used for breeding entities every 5 minutes.
-- Barrels in breed mode will not be stolen from but instead will be used by entities for breeding.
