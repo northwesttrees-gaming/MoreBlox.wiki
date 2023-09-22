@@ -30,34 +30,69 @@ Each type has two versions (open and closed).
 
 | Resource | Added | Updated | Light | Attracted | Explodeable | Glint | Breedable |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Amethyst Shard | 2.0.0 | 2.0.0 | | | | | |
 | Apple | 2.0.0 | 2.0.0 | | | | | |
 | Baked Potato | 2.0.0 | 2.0.0 | | | | | |
 | Beetroot | 2.0.0 | 2.0.0 | | | | | Pig |
+| Blaze Powder | 2.0.0 | 2.0.0 | | | | | |
 | Bonemeal | 2.0.0 | 2.0.0 | | | | | |
 | Carrot | 2.0.0 | 2.0.0 | | Rabbit | | | Pig, Rabbit |
+| Charcoal | 2.0.0 | 2.0.0 | | | | | |
+| Chorus Fruit | 2.0.0 | 2.0.0 | | | | | |
+| Clay Ball | 2.0.0 | 2.0.0 | | | | | |
+| Coal | 2.0.0 | 2.0.0 | | | | | |
 | Cocoa Bean | 2.0.0 | 2.0.0 | | | | | |
+| Diamond | 2.0.0 | 2.0.0 | | | | | |
+| Echo Shard | 2.0.0 | 2.0.0 | | | | | |
+| Emerald | 2.0.0 | 2.0.0 | | | | | |
 | Empty | 2.0.0 | 2.0.0 | | | | | |
 | Enchanted Golden Apple | 2.0.0 | 2.0.0 | | | | Open | |
 | Feather | 2.0.0 | 2.0.0 | | | | | |
 | Flint | 2.0.0 | 2.0.0 | | | | | |
+| Ghast Tear | 2.0.0 | 2.0.0 | | | | | |
+| Glistering Melon Slice | 2.0.0 | 2.0.0 | | | | | |
 | Glow Berry | 2.0.0 | 2.0.0 | Open | Foxes | | | Fox |
 | Glow Ink Sac | 2.0.0 | 2.0.0 | Open | | | | |
 | Glowstone Dust | 2.0.0 | 2.0.0 | Open | | | | |
+| Gold Nugget | 2.0.0 | 2.0.0 | | | | | |
 | Golden Apple | 2.0.0 | 2.0.0 | | | | | |
 | Golden Carrot | 2.0.0 | 2.0.0 | | | | | Donkey, Horse, Pig, Rabbit |
 | Gunpowder | 2.0.0 | 2.0.0 | | | Open | | |
+| Honey Bottle | 2.0.0 | 2.0.0 | | | | | |
 | Honeycomb | 2.0.0 | 2.0.0 | | | | | |
 | Ink Sac | 2.0.0 | 2.0.0 | | | | | |
+| Iron Nugget | 2.0.0 | 2.0.0 | | | | | |
 | Kelp | 2.0.0 | 2.0.0 | | | | | |
+| Lapis Lazuli | 2.0.0 | 2.0.0 | | | | | |
+| Lava Bucket | 2.0.0 | 2.0.0 | Open | | | | |
+| Magma Cream | 2.0.0 | 2.0.0 | | | | | |
+| Melon Slice | 2.0.0 | 2.0.0 | | | | | |
+| Milk Bucket | 2.0.0 | 2.0.0 | | | | | |
+| Nether Star | 2.0.0 | 2.0.0 | | | | Open | |
+| Netherite Scrap | 2.0.0 | 2.0.0 | | | | | |
+| Phantom Membrane | 2.0.0 | 2.0.0 | | | | | |
 | Poisonous Potato | 2.0.0 | 2.0.0 | | | | | |
 | Potato | 2.0.0 | 2.0.0 | | | | | Pig |
+| Prismarine Crystal | 2.0.0 | 2.0.0 | | | | | |
+| Prismarine Shard | 2.0.0 | 2.0.0 | | | | | |
+| Pufferfish | 2.0.0 | 2.0.0 | | | | | |
+| Quartz | 2.0.0 | 2.0.0 | | | | | |
+| Rabbit Foot | 2.0.0 | 2.0.0 | | | | | |
+| Raw Cod | 2.0.0 | 2.0.0 | | | | | |
 | Raw Copper | 2.0.0 | 2.0.0 | | | | | |
 | Raw Gold | 2.0.0 | 2.0.0 | | | | | |
 | Raw Iron | 2.0.0 | 2.0.0 | | | | | |
-| Redstone Dust | 2.0.0 | 2.0.0 | | | | | |
+| Raw Salmon | 2.0.0 | 2.0.0 | | | | | |
+| Redstone | 2.0.0 | 2.0.0 | | | | | |
 | Slime | 2.0.0 | 2.0.0 | | | | | Frog |
+| Rotten Flesh | 2.0.0 | 2.0.0 | | | | | |
+| Scute | 2.0.0 | 2.0.0 | | | | | |
+| Slime | 2.0.0 | 2.0.0 | | | | | |
+| Snowball | 2.0.0 | 2.0.0 | | | | | |
 | Sugar | 2.0.0 | 2.0.0 | | | | | |
 | Sweet Berries | 2.0.0 | 2.0.0 | | Foxes | | | Fox |
+| Tropical Fish | 2.0.0 | 2.0.0 | | | | | |
+| Water Bucket | 2.0.0 | 2.0.0 | | | | | |
 | Wheat | 2.0.0 | 2.0.0 | | | | | Cow, Goat, Llama, Mooshroom, Sheep, Trader Llama |
 
 ## MoreBlox Tags
