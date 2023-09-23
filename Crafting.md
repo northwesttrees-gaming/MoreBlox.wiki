@@ -1,6 +1,7 @@
-# Cart Table
+# Crart Table
 The cart table is used to craft cart-related items and carts themselves.  
-This block has a recipe helper built in to help people craft recipes.
+This block has a recipe helper built in to help people craft recipes.  
+You unlock the recipes for this crafting table when you craft planks.
 ### List of items
 - Entity Horse Cart Parts
 - Follow Key
@@ -8,6 +9,7 @@ This block has a recipe helper built in to help people craft recipes.
 
 # Storage Table
 The Storage Table is used to craft storage blocks.  
-This block has a recipe helper built in to help people craft recipes.
+This block has a recipe helper built in to help people craft recipes.  
+You unlock the recipes for this crafting table when you craft planks.
 ### List of items
 - Empty Barrel
