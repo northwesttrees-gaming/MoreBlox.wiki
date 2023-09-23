@@ -17,6 +17,9 @@ Some blocks have unique properties and mechanics that can be used. When barrels 
 - Glint Textures are applied to models that are enchanted. This is mainly a texture feature.
 - Some blocks such as glow berries, glowstone or glow ink sac items give off a bit of light when open.
 
+## Crafting Recipes
+You can use the crafting helper (green book) to view the recipe for this item in the "Storage Table".
+
 ## Block States
 Each type has two versions (open and closed).
 - **Resource** - *(The item that can be stored)*
@@ -78,14 +81,14 @@ Each type has two versions (open and closed).
 | Pufferfish | 2.0.0 | 2.0.0 | | | | | |
 | Quartz | 2.0.0 | 2.0.0 | | | | | |
 | Rabbit Foot | 2.0.0 | 2.0.0 | | | | | |
-| Raw Cod | 2.0.0 | 2.0.0 | | | | | |
+| Raw Cod | 2.0.0 | 2.0.0 | | | | | Cat, Ocelot |
 | Raw Copper | 2.0.0 | 2.0.0 | | | | | |
 | Raw Gold | 2.0.0 | 2.0.0 | | | | | |
 | Raw Iron | 2.0.0 | 2.0.0 | | | | | |
-| Raw Salmon | 2.0.0 | 2.0.0 | | | | | |
+| Raw Salmon | 2.0.0 | 2.0.0 | | | | | Cat |
 | Redstone | 2.0.0 | 2.0.0 | | | | | |
 | Slime | 2.0.0 | 2.0.0 | | | | | Frog |
-| Rotten Flesh | 2.0.0 | 2.0.0 | | | | | |
+| Rotten Flesh | 2.0.0 | 2.0.0 | | | | | Wolf |
 | Scute | 2.0.0 | 2.0.0 | | | | | |
 | Slime | 2.0.0 | 2.0.0 | | | | | |
 | Snowball | 2.0.0 | 2.0.0 | | | | | |
@@ -112,6 +115,9 @@ Each type has two versions (open and closed).
 | barrels/breeding/glow_berry| | | X | Used for breeding animals that use wheat for breeding |
 | barrels/breeding/wheat | | | X | Used for breeding animals that use wheat for breeding |
 | barrels/breeding/slime | | | X | Used for breeding animals that use wheat for breeding |
+| barrels/breeding/raw_cod | | | X | Used for breeding animals that use wheat for breeding |
+| barrels/breeding/raw_salmon | | | X | Used for breeding animals that use wheat for breeding |
+| barrels/breeding/rotten_flesh | | | X | Used for breeding animals that use wheat for breeding |
 
 ## NBT Variables
 ### Block
