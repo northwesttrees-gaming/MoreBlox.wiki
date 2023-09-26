@@ -1,6 +1,11 @@
 # Description
 The storage barrel is made for (loose/bulk goods). Things such as raw crops like potatoes or carrots, ores such as raw iron, or dust and small goods such as sugar, glowstone dust or other small contents that might be suited for barrel storage.
 
+### Opening/Closing
+You can open and close the barrel by sneaking plus right-clicking the block.  
+This will play a sound and update the model for the block.  
+Most mechanics will only happen when the barrel is in the open state.  
+
 ### Unsupported Items
 Any items that are not supported for the type of block or are not the same resource as the lowest slot id will be dropped on the ground next to the block.
 
