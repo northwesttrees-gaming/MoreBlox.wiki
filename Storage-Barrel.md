@@ -1,6 +1,11 @@
 # Description
 The storage barrel is made for (loose/bulk goods). Things such as raw crops like potatoes or carrots, ores such as raw iron, or dust and small goods such as sugar, glowstone dust or other small contents that might be suited for barrel storage.
 
+# Tutorials
+- MoreBlox: Barrel Storage | 2.0.0
+- MoreBlox: Custom Barrels | 2.0.0
+
+# Features
 ### Opening/Closing
 You can open and close the barrel by sneaking plus right-clicking the block.  
 This will play a sound and update the model for the block.  
@@ -22,10 +27,10 @@ Some blocks have unique properties and mechanics that can be used. When barrels 
 - Glint Textures are applied to models that are enchanted. This is mainly a texture feature.
 - Some blocks such as glow berries, glowstone or glow ink sac items give off a bit of light when open.
 
-## Crafting Recipes
+# Crafting Recipe
 You can use the crafting helper (green book) to view the recipe for this item in the "Storage Table".
 
-## Block States
+# Block States
 Each type has two versions (open and closed).
 - **Resource** - *(The item that can be stored)*
 - **Added** - *(When the resource block was added)*
@@ -103,7 +108,7 @@ Each type has two versions (open and closed).
 | Water Bucket | 2.0.0 | 2.0.0 | | | | | |
 | Wheat | 2.0.0 | 2.0.0 | | | | | Cow, Goat, Llama, Mooshroom, Sheep, Trader Llama |
 
-## MoreBlox Tags
+# MoreBlox Tags
 | Name | Block | Item | Entity | Notes |
 | --- | --- | --- | --- | --- |
 | barrels | X | X | | Block tag is used for right-click mechanics. Used to assign NBT variables when the block is placed. |
@@ -124,7 +129,7 @@ Each type has two versions (open and closed).
 | barrels/breeding/raw_salmon | | | X | Used for breeding animals that use wheat for breeding |
 | barrels/breeding/rotten_flesh | | | X | Used for breeding animals that use wheat for breeding |
 
-## NBT Variables
+# NBT Variables
 ### Block
 | Name | Type | Use |
 | --- | --- | --- |
@@ -136,7 +141,7 @@ Each type has two versions (open and closed).
 | breedTimer | Number | The timer that controls the delay between breeding times |
 | explodePower | Number | The amount of power the block can explode with |
 
-## Config Files
+# Config Files
 | Name | Path | Use |
 | --- | --- | --- |
 | barrels.json | game_dir/config/moreblox/ | Config file that can be edited to add custom barrels |
@@ -165,7 +170,3 @@ Below you can find the config file that makes blocks work properly.
   }
 }
 ```
-
-## Adding Custom Barrels
-Read this page to see how to add support for your own mods using MCreator.
-- Coming Soon
