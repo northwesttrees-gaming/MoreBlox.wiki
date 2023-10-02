@@ -5,7 +5,7 @@ This block has a recipe helper built in to help people craft recipes.
 You unlock the recipes for this crafting table when you craft any kind of [Planks](https://minecraft.wiki/w/Planks).  
 This block can be crafted in the vanilla [Crafting Table](https://minecraft.wiki/w/Crafting_Table).
 ### List of items
-- Entity Horse Cart Parts
+- [Entity Horse Cart Parts](https://github.com/northwesttrees-gaming/MoreBlox/wiki/Carts#entity-horse-cart)
 - [Follow Key](https://github.com/northwesttrees-gaming/MoreBlox/wiki/Follow-Key)
 - [Load Key](https://github.com/northwesttrees-gaming/MoreBlox/wiki/Load-Key)
 # Storage Table
